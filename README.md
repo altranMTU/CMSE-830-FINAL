@@ -15,9 +15,10 @@ This project extends my midterm F1 analysis into an interactive Streamlit applic
 
 Open a terminal in the project folder and run:
 
-
 python -m pip install -r requirements.txt
+
 python data_pipeline.py
+
 python -m streamlit run app.py
 
 
@@ -25,7 +26,6 @@ Skip data collection if the processed CSV files are already in `data/`. Open `ht
 
 The app includes historical race analysis, data quality, model validation, and an interactive pit-stop simulator.
 
-Run the synthetic tests with `python test_project.py`.
 
 ## Limitations
 
